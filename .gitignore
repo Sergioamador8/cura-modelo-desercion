@@ -5,7 +5,8 @@ __pycache__/
 *.pyd
 *.sqlite3
 *.log
-
+data/dataset_desercion_final.csv
+data/*.csv
 # Virtual env
 .venv/
 env/
